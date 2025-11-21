@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+
+# CDK context
+cdk.context.json
+*.d.ts
+
+
+# Dependency directories
+dist/
+build/
+
+
+# VSCode settings
+.vscode/
+
+
+# Environment variables
+.env
+*.env
+
+
+# Python virtual environments
+.venv/
+venv/
+
+
+# OS files
+.DS_Store
+Thumbs.db
