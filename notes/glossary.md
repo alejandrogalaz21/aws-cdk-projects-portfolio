@@ -34,6 +34,18 @@ This stack is safe to delete if you no longer deploy with CDK.
 
 ---
 
+### Init a CDK App
+To create a new CDK application, use the following command:
+
+```bash
+cdk init app --language=<language>
+```
+example typescript:
+
+```bash
+cdk init app --language=typescript
+```
+
 ### S3 Asset Bucket
 
 Created automatically by cdk bootstrap, this bucket stores:
